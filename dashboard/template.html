@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Construction injury and illness: what OSHA's establishment data shows (CY2023-CY2024)</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js" charset="utf-8"></script>
+<style>
+  :root{
+    --ink:#101828; --ink-2:#344054; --muted:#667085; --line:#e4e7ec;
+    --bg:#fbfcfd; --card:#ffffff; --navy:#12304f; --slate:#486581;
+    --red:#b42318; --amber:#d97706; --teal:#0f766e; --grey:#98a2b3;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:var(--teal)}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+  header.top{position:sticky;top:0;z-index:20;background:rgba(251,252,253,.94);
+       backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;
+       padding-top:12px;padding-bottom:12px}
+  .brand{font-weight:650;letter-spacing:-.01em;font-size:15px}
+  .brand span{color:var(--muted);font-weight:450}
+  .tag{font-size:12px;color:var(--muted);text-align:right}
+  .hero{padding:44px 0 8px}
+  h1{font-size:clamp(26px,3.4vw,40px);line-height:1.15;margin:0 0 14px;letter-spacing:-.02em;
+     font-weight:680;max-width:24ch}
+  .lede{font-size:17px;color:var(--ink-2);max-width:74ch;margin:0 0 8px}
+  .lede strong{font-weight:620}
+  .src{font-size:13px;color:var(--muted);margin:10px 0 0;max-width:80ch}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:26px 0 4px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .kpi .v{font-size:26px;font-weight:660;letter-spacing:-.02em;line-height:1.1}
+  .kpi .l{font-size:12.5px;color:var(--muted);margin-top:5px}
+  .filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:22px 0 6px;
+       padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+  .filters .lab{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);
+       margin-right:2px}
+  .pill{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px;
+       font-size:13px;cursor:pointer;color:var(--ink-2)}
+  .pill.on{background:var(--navy);border-color:var(--navy);color:#fff}
+  select{font:inherit;font-size:13px;padding:6px 9px;border:1px solid var(--line);
+       border-radius:8px;background:#fff;color:var(--ink);max-width:290px}
+  .reset{margin-left:auto;font-size:13px;color:var(--muted);background:none;border:none;
+       cursor:pointer;text-decoration:underline}
+  section{padding:30px 0 6px}
+  h2{font-size:20px;margin:0 0 4px;letter-spacing:-.01em;font-weight:640}
+  .sub{font-size:14px;color:var(--muted);margin:0 0 14px;max-width:88ch}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 10px 4px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:900px){.grid2,.grid3{grid-template-columns:1fr}}
+  .note{font-size:12.5px;color:var(--muted);margin:8px 2px 0}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card);
+       border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:9px 11px;text-align:right;border-bottom:1px solid var(--line)}
+  th:first-child,td:first-child{text-align:left}
+  thead th{background:#f4f6f8;font-weight:600;font-size:12px;text-transform:uppercase;
+       letter-spacing:.05em;color:var(--ink-2)}
+  tbody tr:last-child td{border-bottom:none}
+  .num{font-variant-numeric:tabular-nums}
+  .limits{background:#fff;border:1px solid var(--line);border-left:3px solid var(--amber);
+       border-radius:10px;padding:16px 20px;margin-top:8px}
+  .limits h3{margin:0 0 8px;font-size:15px}
+  .limits ul{margin:0;padding-left:18px;color:var(--ink-2);font-size:14px}
+  .limits li{margin-bottom:7px}
+  footer{margin:44px 0 60px;padding-top:18px;border-top:1px solid var(--line);
+       font-size:13px;color:var(--muted)}
+  .badge{display:inline-block;font-size:11.5px;color:var(--muted);border:1px solid var(--line);
+       border-radius:6px;padding:2px 7px;margin-left:6px;vertical-align:middle}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">HSE analytics · construction <span>portfolio project</span></div>
+    <div class="tag">OSHA Injury Tracking Application<br>CY2023 &amp; CY2024 case detail, NAICS 23</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>Where construction injuries actually concentrate</h1>
+    <p class="lede">18,701 recordable injury and illness cases reported by 3,659 US construction
+      establishments over two calendar years. <strong>Contact with objects drives the case count.
+      Falls drive the lost days.</strong> The trades and activities below are where an HSE team
+      would get the most return per hour spent.</p>
+    <p class="src">Source: OSHA Injury Tracking Application, establishment-specific case detail
+      data (Forms 300/301) for calendar years 2023 and 2024, filtered to NAICS sector 23.
+      Rates shown are descriptive for this reporting population only, not industry estimates.</p>
+    <div class="kpis" id="kpis"></div>
+    <div class="filters">
+      <span class="lab">Year</span>
+      <button class="pill on" data-year="all">Both</button>
+      <button class="pill" data-year="2023">CY2023</button>
+      <button class="pill" data-year="2024">CY2024</button>
+      <span class="lab" style="margin-left:10px">Trade</span>
+      <select id="selTrade"></select>
+      <span class="lab">Exposure</span>
+      <select id="selEvent"></select>
+      <button class="reset" id="btnReset">reset filters</button>
+    </div>
+  </div>
+
+  <section>
+    <h2>Frequency is not severity</h2>
+    <p class="sub">Each exposure group's share of cases against its share of days away from work
+      or on restricted duty. The gap between the two bars is the argument for spending safety
+      effort on severity, not just on report counts.</p>
+    <div class="grid2">
+      <div class="card"><div id="mixChart" style="height:400px"></div></div>
+      <div class="card"><div id="sevChart" style="height:400px"></div></div>
+    </div>
+    <p class="note" id="mixNote"></p>
+  </section>
+
+  <section>
+    <h2>Which trades carry the burden</h2>
+    <p class="sub">Ranked by cases for the current filters. Click a bar to filter the rest of the
+      page to that trade. The rate view divides cases by the establishment's reported hours
+      worked, so it corrects for size within this population.</p>
+    <div class="card" style="padding-top:12px">
+      <div style="display:flex;gap:8px;margin:4px 4px 0">
+        <button class="pill on" data-metric="cases">Cases</button>
+        <button class="pill" data-metric="days">Days away / restricted</button>
+        <button class="pill" data-metric="rate">Cases per 200k hours</button>
+      </div>
+      <div id="tradeChart" style="height:520px"></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Trade by exposure: the cells that matter</h2>
+    <p class="sub">Case counts for the largest trades against each exposure group. Dark cells are
+      where volume sits; hover for deaths, severity and median days away.</p>
+    <div class="card"><div id="heat" style="height:560px"></div></div>
+  </section>
+
+  <section>
+    <h2>How long people are off</h2>
+    <p class="sub">Distribution of days away from work among cases that lost at least one day,
+      and the monthly pattern of reported cases.</p>
+    <div class="grid2">
+      <div class="card"><div id="daysChart" style="height:360px"></div></div>
+      <div class="card"><div id="monthChart" style="height:360px"></div></div>
+    </div>
+    <div class="grid2" style="margin-top:16px">
+      <div class="card"><div id="weekChart" style="height:320px"></div></div>
+      <div class="card"><div id="hourChart" style="height:320px"></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Concentration: a short list, not the whole population</h2>
+    <p class="sub">Cumulative share of cases and of lost days, with establishments ranked by case
+      count. Case concentration mostly tracks size, so the comparison against the share of hours
+      those same establishments report is the honest test.</p>
+    <div class="grid2">
+      <div class="card"><div id="concChart" style="height:380px"></div></div>
+      <div class="card" style="padding:20px 22px">
+        <div id="concStats"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What people were doing</h2>
+    <p class="sub">Rule-based buckets over the employer's free-text description of what the worker
+      was doing before the incident. Approximate by construction: read the coverage note before
+      using it for decisions.</p>
+    <div class="card"><div id="actChart" style="height:430px"></div></div>
+    <p class="note" id="actNote"></p>
+  </section>
+
+  <section>
+    <h2>The largest trade-by-exposure cells</h2>
+    <p class="sub">Top cells by lost days for the current filters.</p>
+    <div id="tableWrap"></div>
+  </section>
+
+  <section>
+    <h2>What this data cannot tell you</h2>
+    <div class="limits" id="limits"></div>
+  </section>
+
+  <footer>
+    <p>Built from OSHA Injury Tracking Application public data (Forms 300A summary and 300/301
+      case detail), calendar years 2023 and 2024, NAICS sector 23. Trade names follow the 2022
+      NAICS structure published by the US Census Bureau. Exposure, injury nature and body part
+      groups follow the first digit of the OIICS codes OSHA assigns to each case narrative.</p>
+    <p>Code, data build script and notebook: see the repository. This page is generated; every
+      figure is computed by <code>analysis/analyze.py</code>.</p>
+  </footer>
+</main>
+
+<script>
+const D = __PAYLOAD__;
+
+const TRADES = D.trades_order;
+const EVENTS = D.events_order;
+const TIDX = Object.fromEntries(TRADES.map((t,i)=>[t,i]));
+const EIDX = Object.fromEntries(EVENTS.map((e,i)=>[e,i]));
+const YIDX = {"2023":0,"2024":1};
+const SEV_COLORS = {"Death":"#7f1d1d","DAFW":"#b42318","DJTR":"#d97706","Other":"#98a2b3"};
+const SEV_ORDER = ["Death","DAFW","DJTR","Other"];
+
+const state = {year:"all", trade:"all", event:"all", metric:"cases"};
+
+const fmt = n => (n==null||isNaN(n)) ? "–" : n.toLocaleString("en-US");
+const pct = (x,d=1) => (x==null||isNaN(x)) ? "–" : (x*100).toFixed(d)+"%";
+
+function cubeRows(){
+  return D.cube.filter(r =>
+    (state.year==="all" || String(r.year)===state.year) &&
+    (state.trade==="all" || r.trade===state.trade) &&
+    (state.event==="all" || r.event_div===state.event));
+}
+function sums(rows){
+  const s={cases:0,deaths:0,dafw:0,djtr:0,other:0,days:0,dafw_days:0};
+  for(const r of rows){ for(const k in s) s[k]+=r[k]||0; }
+  return s;
+}
+function groupBy(rows,key){
+  const m=new Map();
+  for(const r of rows){
+    const k=r[key];
+    if(!m.has(k)) m.set(k,{cases:0,deaths:0,dafw:0,djtr:0,other:0,days:0,dafw_days:0});
+    const o=m.get(k);
+    for(const f in o) o[f]+=r[f]||0;
+  }
+  return m;
+}
+function dafwValues(fn){
+  const out=[];
+  for(const p of D.dafw_points){
+    if(fn(TRADES[p[0]], EVENTS[p[1]], String(2023+p[2]))) out.push(p[3]);
+  }
+  return out;
+}
+function median(a){
+  if(!a.length) return null;
+  const b=a.slice().sort((x,y)=>x-y), m=b.length>>1;
+  return b.length%2 ? b[m] : (b[m-1]+b[m])/2;
+}
+function quantile(a,q){
+  if(!a.length) return null;
+  const b=a.slice().sort((x,y)=>x-y);
+  const pos=(b.length-1)*q, lo=Math.floor(pos), hi=Math.ceil(pos);
+  return b[lo]+(b[hi]-b[lo])*(pos-lo);
+}
+function hoursFor(){
+  let h=0;
+  for(const r of D.trade_year_hours){
+    if(state.trade!=="all" && r.trade!==state.trade) continue;
+    if(state.year!=="all" && r.year!==state.year) continue;
+    h+=r.hours;
+  }
+  return h;
+}
+
+const LAYOUT = {
+  margin:{l:8,r:16,t:10,b:8}, font:{family:'-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif',
+  size:12, color:"#344054"}, paper_bgcolor:"rgba(0,0,0,0)", plot_bgcolor:"rgba(0,0,0,0)",
+  hoverlabel:{bgcolor:"#101828",font:{color:"#fff",size:12}}, showlegend:false
+};
+const CONFIG = {displayModeBar:false, responsive:true};
+
+/* ---------------- KPI ---------------- */
+function renderKpis(){
+  const rows=cubeRows(), s=sums(rows);
+  const hours=hoursFor();
+  const dafwVals=dafwValues((t,e,y)=>(state.year==="all"||y===state.year) &&
+      (state.trade==="all"||t===state.trade) && (state.event==="all"||e===state.event));
+  const med=median(dafwVals);
+  const serious=(s.deaths+s.dafw)/Math.max(s.cases,1);
+  const rate=hours>0 ? s.cases*200000/hours : null;
+  const items=[
+    [fmt(s.cases),"recordable cases"],
+    [fmt(s.deaths),"deaths"],
+    [pct(serious),"cases with days away or a death"],
+    [med==null?"–":fmt(Math.round(med))+" d","median days away"],
+    [rate==null?"–":rate.toFixed(2),"cases per 200k hours"],
+    [fmt(Math.round(hours/2000)),"FTE-years of exposure"]
+  ];
+  document.getElementById("kpis").innerHTML = items.map(([v,l])=>
+    `<div class="kpi"><div class="v num">${v}</div><div class="l">${l}</div></div>`).join("");
+}
+
+/* ---------------- frequency vs severity ---------------- */
+function renderMix(){
+  const rows=cubeRows(), s=sums(rows);
+  const g=groupBy(rows,"event_div");
+  const arr=[...g.entries()].filter(([k])=>k!=="Not coded")
+    .map(([k,v])=>({k, cases:v.cases, days:v.days,
+      share_cases:v.cases/s.cases, share_days:v.days/s.days,
+      deaths:v.deaths, dafw_share:v.cases? v.dafw/v.cases:0}))
+    .sort((a,b)=>b.share_days-a.share_days);
+  const labels=arr.map(a=>a.k);
+  const t=[
+    {type:"bar",name:"Share of cases",x:arr.map(a=>a.share_cases*100),y:labels,orientation:"h",
+     marker:{color:"#98a2b3"},hovertemplate:"%{y}<br>%{x:.1f}% of cases<extra></extra>"},
+    {type:"bar",name:"Share of days away / restricted",x:arr.map(a=>a.share_days*100),y:labels,
+     orientation:"h",marker:{color:"#b42318"},
+     hovertemplate:"%{y}<br>%{x:.1f}% of lost days<extra></extra>"}
+  ];
+  Plotly.react("mixChart",t,Object.assign({},LAYOUT,{barmode:"group",showlegend:true,
+    legend:{orientation:"h",y:1.08,x:0,font:{size:11}},
+    xaxis:{title:{text:"percent of total",font:{size:11}},gridcolor:"#eef1f4",ticksuffix:"%"},
+    yaxis:{automargin:true,tickfont:{size:11}},margin:{l:8,r:24,t:34,b:40}}),CONFIG);
+
+  const falls=arr.find(a=>a.k.startsWith("Falls"));
+  const contact=arr.find(a=>a.k.startsWith("Contact"));
+  if(falls&&contact){
+    document.getElementById("mixNote").textContent =
+      `Contact with objects and equipment accounts for ${pct(contact.share_cases)} of cases but ` +
+      `${pct(contact.share_days)} of lost days; falls are ${pct(falls.share_cases)} of cases and ` +
+      `${pct(falls.share_days)} of lost days. Same exposure count, different bill.`;
+  }
+}
+
+/* ---------------- severity mix ---------------- */
+function renderSev(){
+  const rows=cubeRows();
+  const g=groupBy(rows,"event_div");
+  const order=[...g.keys()].filter(k=>k!=="Not coded");
+  const traces=SEV_ORDER.map(o=>({
+    type:"bar",name:o,x:order,
+    y:order.map(k=>{const v=g.get(k); return v ? (o==="Death"?v.deaths:v[o==="DAFW"?"dafw":o==="DJTR"?"djtr":"other"]) : 0;}),
+    marker:{color:SEV_COLORS[o]},
+    hovertemplate:"%{x}<br>"+o+": %{y}<extra></extra>"
+  }));
+  Plotly.react("sevChart",traces,Object.assign({},LAYOUT,{barmode:"stack",showlegend:true,
+    legend:{orientation:"h",y:1.1,x:0,font:{size:11}},
+    xaxis:{tickangle:-25,tickfont:{size:10.5},automargin:true},
+    yaxis:{title:{text:"cases",font:{size:11}},gridcolor:"#eef1f4"},
+    margin:{l:52,r:12,t:34,b:74}}),CONFIG);
+}
+
+/* ---------------- trades ---------------- */
+function renderTrades(){
+  const rows=cubeRows();
+  const g=groupBy(rows,"trade");
+  let arr=[...g.entries()].map(([k,v])=>({k,...v}));
+  if(state.metric==="rate"){
+    const hm={};
+    for(const r of D.trade_year_hours){
+      if(state.year!=="all" && r.year!==state.year) continue;
+      hm[r.trade]=(hm[r.trade]||0)+r.hours;
+    }
+    arr=arr.map(a=>({...a, val: hm[a.k]? a.cases*200000/hm[a.k] : 0}));
+  } else if(state.metric==="days"){ arr=arr.map(a=>({...a,val:a.days})); }
+  else { arr=arr.map(a=>({...a,val:a.cases})); }
+  arr=arr.filter(a=>a.val>0).sort((a,b)=>a.val-b.val);
+  const show=arr.slice(-22);
+  const maxV=Math.max(...show.map(a=>a.val),1);
+  Plotly.react("tradeChart",[{
+    type:"bar",orientation:"h",y:show.map(a=>a.k),x:show.map(a=>a.val),
+    marker:{color:show.map(a=>state.trade===a.k?"#12304f":"#486581")},
+    customdata:show.map(a=>[a.cases,a.days,a.deaths]),
+    text:show.map(a=>state.metric==="rate"?a.val.toFixed(2):fmt(a.val)),
+    textposition:"outside",cliponaxis:false,textfont:{size:10.5},
+    hovertemplate:"%{y}<br>"+(state.metric==="rate"?"%{x:.2f} per 200k hours":"%{x:,}")+
+      "<br>%{customdata[0]:,} cases, %{customdata[1]:,} days, %{customdata[2]} deaths<extra></extra>"
+  }],Object.assign({},LAYOUT,{xaxis:{gridcolor:"#eef1f4",range:[0,maxV*1.18],
+    title:{text:state.metric==="rate"?"cases per 200k hours":(state.metric==="days"?"days away or restricted":"cases"),font:{size:11}}},
+    yaxis:{automargin:true,tickfont:{size:10.5}},margin:{l:8,r:60,t:10,b:34}}),CONFIG);
+  document.getElementById("tradeChart").on("plotly_click",ev=>{
+    const t=ev.points[0].y;
+    setState({trade: state.trade===t?"all":t});
+  });
+}
+
+/* ---------------- heatmap ---------------- */
+function renderHeat(){
+  const rows=cubeRows();
+  const g=groupBy(rows,"trade");
+  const top=[...g.entries()].sort((a,b)=>b[1].cases-a[1].cases).slice(0,14).map(e=>e[0]);
+  const cols=EVENTS.filter(e=>e!=="Not coded");
+  const z=[], txt=[], hover=[];
+  for(const t of top){
+    const zr=[], tr=[], hr=[];
+    for(const e of cols){
+      const cell=D.cube.filter(r=>r.trade===t && r.event_div===e &&
+        (state.year==="all"||String(r.year)===state.year));
+      const c=cell.reduce((a,r)=>a+r.cases,0);
+      const d=cell.reduce((a,r)=>a+r.days,0);
+      const dd=cell.reduce((a,r)=>a+r.deaths,0);
+      const da=cell.reduce((a,r)=>a+r.dafw,0);
+      zr.push(c); tr.push(c?fmt(c):"");
+      hr.push(`${t}<br>${e}<br>${fmt(c)} cases, ${fmt(d)} days<br>${dd} deaths, ${c?pct(da/c):"–"} with days away`);
+    }
+    z.push(zr); txt.push(tr); hover.push(hr);
+  }
+  Plotly.react("heat",[{
+    type:"heatmap",z:z,x:cols,y:top,text:txt,texttemplate:"%{text}",textfont:{size:10},
+    customdata:hover,hovertemplate:"%{customdata}<extra></extra>",
+    colorscale:[[0,"#f6f8fa"],[0.15,"#dfe7ee"],[0.4,"#9fb3c8"],[0.7,"#486581"],[1,"#12304f"]],
+    colorbar:{title:{text:"cases",font:{size:10}},thickness:10,len:.6,tickfont:{size:10}},
+    xgap:1.5,ygap:1.5
+  }],Object.assign({},LAYOUT,{xaxis:{tickangle:-28,tickfont:{size:10},automargin:true,side:"bottom"},
+    yaxis:{automargin:true,tickfont:{size:10.5},autorange:"reversed"},
+    margin:{l:8,r:8,t:8,b:96}}),CONFIG);
+}
+
+/* ---------------- days distribution & time ---------------- */
+function renderDays(){
+  const x=D.days_dist.map(d=>d.bucket), y=D.days_dist.map(d=>d.cases);
+  Plotly.react("daysChart",[{type:"bar",x:x,y:y,marker:{color:"#486581"},
+    hovertemplate:"%{x}<br>%{y:,} cases<extra></extra>"}],
+    Object.assign({},LAYOUT,{title:{text:"Days away from work per case (cases with ≥1 day)",font:{size:12.5},x:0.01},
+    xaxis:{tickangle:-30,tickfont:{size:10},automargin:true},yaxis:{gridcolor:"#eef1f4"},
+    margin:{l:52,r:12,t:34,b:66}}),CONFIG);
+}
+function renderMonth(){
+  const years=[...new Set(D.seasonality.map(s=>s.year))].sort();
+  const traces=years.map(y=>({
+    type:"scatter",mode:"lines+markers",name:String(y),
+    x:D.seasonality.filter(s=>s.year===y).map(s=>s.month),
+    y:D.seasonality.filter(s=>s.year===y).map(s=>s.cases),
+    line:{width:2.2,color:y===2023?"#486581":"#0f766e"},marker:{size:4},
+    hovertemplate:"month %{x}, "+y+": %{y:,} cases<extra></extra>"
+  }));
+  Plotly.react("monthChart",traces,Object.assign({},LAYOUT,{showlegend:true,
+    legend:{orientation:"h",y:1.12,x:0,font:{size:11}},
+    title:{text:"Reported cases by month of incident",font:{size:12.5},x:0.01},
+    xaxis:{tickmode:"array",tickvals:[1,2,3,4,5,6,7,8,9,10,11,12],
+      ticktext:["J","F","M","A","M","J","J","A","S","O","N","D"],gridcolor:"#eef1f4"},
+    yaxis:{gridcolor:"#eef1f4"},margin:{l:52,r:12,t:34,b:34}}),CONFIG);
+}
+function renderWeekHour(){
+  Plotly.react("weekChart",[{type:"bar",x:D.weekday.map(w=>w.weekday_name),y:D.weekday.map(w=>w.cases),
+    marker:{color:"#486581"},hovertemplate:"%{x}<br>%{y:,} cases<extra></extra>"}],
+    Object.assign({},LAYOUT,{title:{text:"Cases by day of week",font:{size:12.5},x:0.01},
+    xaxis:{tickfont:{size:11}},yaxis:{gridcolor:"#eef1f4"},margin:{l:52,r:12,t:34,b:34}}),CONFIG);
+  Plotly.react("hourChart",[{type:"bar",x:D.hour.map(h=>h.hour),y:D.hour.map(h=>h.cases),
+    marker:{color:"#0f766e"},hovertemplate:"%{x}:00<br>%{y:,} cases<extra></extra>"}],
+    Object.assign({},LAYOUT,{title:{text:"Cases by hour of incident",font:{size:12.5},x:0.01},
+    xaxis:{tickfont:{size:10},dtick:3,gridcolor:"#eef1f4"},yaxis:{gridcolor:"#eef1f4"},
+    margin:{l:52,r:12,t:34,b:34}}),CONFIG);
+}
+
+/* ---------------- concentration ---------------- */
+function renderConc(){
+  const c=D.curve;
+  Plotly.react("concChart",[
+    {type:"scatter",mode:"lines",x:c.map(p=>p.cum_est*100),y:c.map(p=>p.cum_cases*100),
+     name:"cases",line:{color:"#12304f",width:2.4},
+     hovertemplate:"top %{x:.0f}% of establishments<br>%{y:.0f}% of cases<extra></extra>"},
+    {type:"scatter",mode:"lines",x:c.map(p=>p.cum_est*100),y:c.map(p=>p.cum_days*100),
+     name:"days away / restricted",line:{color:"#b42318",width:2.4,dash:"dot"},
+     hovertemplate:"top %{x:.0f}% of establishments<br>%{y:.0f}% of lost days<extra></extra>"},
+    {type:"scatter",mode:"lines",x:[0,100],y:[0,100],name:"proportional to size",
+     line:{color:"#98a2b3",width:1,dash:"dash"},hoverinfo:"skip"}
+  ],Object.assign({},LAYOUT,{showlegend:true,legend:{orientation:"h",y:1.12,x:0,font:{size:11}},
+    title:{text:"Cumulative share, establishments ranked by case count",font:{size:12.5},x:0.01},
+    xaxis:{title:{text:"% of establishments",font:{size:11}},gridcolor:"#eef1f4"},
+    yaxis:{title:{text:"cumulative %",font:{size:11}},gridcolor:"#eef1f4"},
+    margin:{l:56,r:14,t:34,b:44}}),CONFIG);
+
+  const k=D.concentration;
+  const rows=[
+    ["Top 10% of establishments", pct(k.top10pct_share_cases), pct(k.top10pct_share_days)],
+    ["Top 20% of establishments", pct(k.top20pct_share_cases), pct(k.top20pct_share_days)],
+    ["Share of reported hours held by the top 10%", pct(k.top10pct_share_hours), "—"],
+    ["Establishments with a single case", pct(k.share_est_one_case), "—"],
+    ["Establishments with 10 or more cases", pct(k.share_est_10plus), "—"],
+    ["Rank correlation, hours vs cases", k.spearman_log_hours_cases.toFixed(2), "—"]
+  ];
+  document.getElementById("concStats").innerHTML =
+    `<table><thead><tr><th></th><th>cases</th><th>lost days</th></tr></thead><tbody>` +
+    rows.map(r=>`<tr><td>${r[0]}</td><td class="num">${r[1]}</td><td class="num">${r[2]}</td></tr>`).join("") +
+    `</tbody></table>` +
+    `<p class="note">Of the ${fmt(k.n_est_expected20)} establishments with at least 20 expected cases,
+     only ${k.n_est_high_ratio} reported at least 1.5 times the volume their hours predict. Those
+     ${k.n_est_high_ratio} hold ${pct(k.share_cases_in_high_ratio_est)} of all cases. Concentration is real
+     but modest: it is mostly size, not a small set of outliers.</p>`;
+}
+
+/* ---------------- activity ---------------- */
+function renderActivity(){
+  const rows=[...D.activity].sort((a,b)=>a.cases-b.cases);
+  Plotly.react("actChart",[
+    {type:"bar",orientation:"h",y:rows.map(r=>r.activity),x:rows.map(r=>r.share_cases*100),
+     name:"share of cases",marker:{color:"#98a2b3"},
+     hovertemplate:"%{y}<br>%{x:.1f}% of cases<extra></extra>"},
+    {type:"bar",orientation:"h",y:rows.map(r=>r.activity),x:rows.map(r=>r.share_days*100),
+     name:"share of lost days",marker:{color:"#b42318"},
+     hovertemplate:"%{y}<br>%{x:.1f}% of lost days<extra></extra>"}
+  ],Object.assign({},LAYOUT,{barmode:"group",showlegend:true,
+    legend:{orientation:"h",y:1.08,x:0,font:{size:11}},
+    xaxis:{title:{text:"percent",font:{size:11}},gridcolor:"#eef1f4",ticksuffix:"%"},
+    yaxis:{automargin:true,tickfont:{size:10.5}},margin:{l:8,r:24,t:32,b:38}}),CONFIG);
+  const matched=D.kpi.activity_matched_share;
+  document.getElementById("actNote").textContent =
+    `Rules matched ${pct(matched)} of cases to a bucket; the remainder is the grey "not described" bar. ` +
+    `Buckets are mutually exclusive and first-match wins, so a roofer carrying shingles up a ladder lands ` +
+    `in the climbing bucket. Treat this as a screening view, not a classification.`;
+}
+
+/* ---------------- table ---------------- */
+function renderTable(){
+  const rows=cubeRows();
+  const g=new Map();
+  for(const r of rows){
+    const k=r.trade+"||"+r.event_div;
+    if(!g.has(k)) g.set(k,{trade:r.trade,event:r.event_div,cases:0,days:0,deaths:0,dafw:0});
+    const o=g.get(k);
+    o.cases+=r.cases; o.days+=r.days; o.deaths+=r.deaths; o.dafw+=r.dafw;
+  }
+  const arr=[...g.values()].filter(x=>x.cases>=15).sort((a,b)=>b.days-a.days).slice(0,12);
+  const totalDays=[...g.values()].reduce((a,x)=>a+x.days,0);
+  document.getElementById("tableWrap").innerHTML =
+    `<table><thead><tr><th>Trade</th><th>Exposure group</th><th>Cases</th><th>Deaths</th>
+      <th>Days away / restricted</th><th>Share of lost days</th></tr></thead><tbody>` +
+    arr.map(r=>`<tr><td>${r.trade}</td><td>${r.event}</td>
+      <td class="num">${fmt(r.cases)}</td><td class="num">${fmt(r.deaths)}</td>
+      <td class="num">${fmt(r.days)}</td><td class="num">${pct(r.days/totalDays)}</td></tr>`).join("") +
+    `</tbody></table>`;
+}
+
+/* ---------------- limits ---------------- */
+function renderLimits(){
+  const k=D.kpi;
+  const items=[
+    `Not a census and not a rate estimate. OSHA states that the ITA data are not statistically
+     representative of all establishments in an industry and should not be used to calculate
+     industry incidence rates. The rates on this page describe this reporting population only.`,
+    `Large employers only. Case detail comes from establishments with 100 or more employees in
+     the industries listed in Appendix B to 29 CFR 1904 Subpart E. Most US construction firms are
+     far smaller, so small-contractor risk is largely absent here.`,
+    `The reporting population changed between years. CY2023 has ${fmt(D.kpi_year["2023"].establishments)}
+     establishments and CY2024 has ${fmt(D.kpi_year["2024"].establishments)}. Raw year-to-year
+     comparisons are unsafe; only the matched panel of establishments present in both years
+     (${fmt(D.panel.establishments_in_both_years)}) supports a comparison.`,
+    `Exposure, nature and body part are machine-assigned. OSHA codes the narratives with the BLS
+     OIICS autocoder at two digits only; ${pct(1-k.part_coded_share)} of cases have no body-part code and
+     ${pct(1-k.event_coded_share)} have no exposure code. Occupation codes come from an ML model
+     (NIOCCS) and ${pct(1-k.occupation_coded_share)} of job descriptions are uncoded.`,
+    `No task-level denominators. Hours are reported per establishment for the whole year, so the
+     data cannot tell you the risk of a specific operation, crew or shift, only the mix of what
+     was reported.`,
+    `Nothing here identifies cause. A high count of falls from ladders in a trade reflects exposure,
+     reporting practice, work design and site conditions together; the data cannot separate them.
+     OSHA also warns against ranking establishments as safest or most dangerous from these numbers.`,
+    `Deaths are understated. Case detail captures fatalities only where the establishment reported
+     a Form 300 case; OSHA's separate fatality and severe-injury reporting channels are the
+     authoritative count, and ${fmt(k.deaths)} deaths over two years is too few for trade-level
+     inference.`,
+    `Days away are employer-reported estimates, capped in practice by return-to-work programmes.
+     Restricted-duty days are counted separately and should not be read as days away.`
+  ];
+  document.getElementById("limits").innerHTML =
+    `<h3>Read this before quoting any number on the page</h3><ul>` +
+    items.map(i=>`<li>${i}</li>`).join("") + `</ul>`;
+}
+
+/* ---------------- filters ---------------- */
+function fillSelects(){
+  const st=document.getElementById("selTrade");
+  st.innerHTML=`<option value="all">All construction trades</option>` +
+    TRADES.map(t=>`<option value="${t}">${t}</option>`).join("");
+  const se=document.getElementById("selEvent");
+  se.innerHTML=`<option value="all">All exposures</option>` +
+    EVENTS.filter(e=>e!=="Not coded").map(e=>`<option value="${e}">${e}</option>`).join("");
+  st.onchange=()=>setState({trade:st.value});
+  se.onchange=()=>setState({event:se.value});
+}
+function setState(patch){
+  Object.assign(state,patch);
+  document.querySelectorAll("[data-year]").forEach(b=>
+    b.classList.toggle("on", b.dataset.year===state.year));
+  document.querySelectorAll("[data-metric]").forEach(b=>
+    b.classList.toggle("on", b.dataset.metric===state.metric));
+  document.getElementById("selTrade").value=state.trade;
+  document.getElementById("selEvent").value=state.event;
+  renderAll();
+}
+function renderAll(){
+  renderKpis(); renderMix(); renderSev(); renderTrades(); renderHeat();
+  renderTable();
+}
+document.addEventListener("DOMContentLoaded",()=>{
+  fillSelects();
+  document.querySelectorAll("[data-year]").forEach(b=>b.onclick=()=>setState({year:b.dataset.year}));
+  document.querySelectorAll("[data-metric]").forEach(b=>b.onclick=()=>{state.metric=b.dataset.metric;setState({});});
+  document.getElementById("btnReset").onclick=()=>setState({year:"all",trade:"all",event:"all"});
+  renderAll();
+  renderDays(); renderMonth(); renderWeekHour(); renderConc(); renderActivity(); renderLimits();
+});
+</script>
+</body>
+</html>

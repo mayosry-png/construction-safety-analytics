@@ -1,0 +1,371 @@
+trade,event_div,year,cases,deaths,dafw,djtr,other,days,dafw_days,median_days
+All Other Specialty Trade Contractors,Contact with objects and equipment,2023,31,0,8,11,12,360,107,3.5
+All Other Specialty Trade Contractors,Contact with objects and equipment,2024,65,0,10,12,43,796,300,12.0
+All Other Specialty Trade Contractors,"Falls, slips, and trips",2023,21,0,11,6,4,1151,790,19.0
+All Other Specialty Trade Contractors,"Falls, slips, and trips",2024,20,0,8,8,4,909,398,27.5
+All Other Specialty Trade Contractors,Not coded,2023,4,0,2,0,2,22,22,11.0
+All Other Specialty Trade Contractors,Not coded,2024,4,0,1,0,3,150,16,16.0
+All Other Specialty Trade Contractors,Overexertion and bodily reaction,2023,10,0,8,2,0,548,212,7.5
+All Other Specialty Trade Contractors,Overexertion and bodily reaction,2024,16,0,3,7,6,846,63,10.0
+All Other Specialty Trade Contractors,Transportation and pedestrian incidents,2023,5,0,3,1,1,57,13,3.0
+All Other Specialty Trade Contractors,Transportation and pedestrian incidents,2024,8,1,2,2,3,117,55,27.5
+All Other Specialty Trade Contractors,"Violence, animals, and other person-related incidents",2023,1,0,1,0,0,75,75,75.0
+Code not in the 2022 NAICS list (238230),Contact with objects and equipment,2023,1,0,1,0,0,56,35,35.0
+Commercial and Institutional Building Construction,Contact with objects and equipment,2023,135,0,24,28,83,2236,1353,21.0
+Commercial and Institutional Building Construction,Contact with objects and equipment,2024,148,0,18,31,99,1522,511,6.0
+Commercial and Institutional Building Construction,"Exposure to harmful substances, environments, or electricity",2023,3,0,1,0,2,3,3,3.0
+Commercial and Institutional Building Construction,"Exposure to harmful substances, environments, or electricity",2024,7,0,1,1,5,6,1,1.0
+Commercial and Institutional Building Construction,"Falls, slips, and trips",2023,63,0,16,29,18,1588,785,24.5
+Commercial and Institutional Building Construction,"Falls, slips, and trips",2024,45,0,16,13,16,963,471,16.0
+Commercial and Institutional Building Construction,Fires and explosions,2023,1,0,0,0,1,0,0,
+Commercial and Institutional Building Construction,Fires and explosions,2024,1,0,0,1,0,180,0,
+Commercial and Institutional Building Construction,Not coded,2023,2,0,1,1,0,140,80,80.0
+Commercial and Institutional Building Construction,Not coded,2024,13,0,3,4,6,164,17,8.5
+Commercial and Institutional Building Construction,Overexertion and bodily reaction,2023,73,0,15,33,25,1864,570,7.0
+Commercial and Institutional Building Construction,Overexertion and bodily reaction,2024,47,0,14,11,22,840,384,14.0
+Commercial and Institutional Building Construction,Transportation and pedestrian incidents,2023,5,0,0,2,3,126,0,
+Commercial and Institutional Building Construction,Transportation and pedestrian incidents,2024,9,0,3,0,6,142,57,28.5
+Commercial and Institutional Building Construction,"Violence, animals, and other person-related incidents",2023,6,0,2,0,4,14,14,7.0
+Drywall and Insulation Contractors,Contact with objects and equipment,2023,58,0,18,12,28,605,214,6.0
+Drywall and Insulation Contractors,Contact with objects and equipment,2024,64,0,12,18,34,166,84,5.5
+Drywall and Insulation Contractors,"Exposure to harmful substances, environments, or electricity",2023,3,0,1,0,2,15,15,15.0
+Drywall and Insulation Contractors,"Exposure to harmful substances, environments, or electricity",2024,1,0,1,0,0,2,2,2.0
+Drywall and Insulation Contractors,"Falls, slips, and trips",2023,32,1,14,10,7,1734,1012,42.0
+Drywall and Insulation Contractors,"Falls, slips, and trips",2024,24,0,11,10,3,1198,829,58.5
+Drywall and Insulation Contractors,Not coded,2023,3,0,1,1,1,40,39,39.0
+Drywall and Insulation Contractors,Not coded,2024,12,0,6,6,0,516,385,82.5
+Drywall and Insulation Contractors,Overexertion and bodily reaction,2023,35,0,13,15,7,1745,768,15.0
+Drywall and Insulation Contractors,Overexertion and bodily reaction,2024,30,0,6,21,3,1227,178,30.0
+Drywall and Insulation Contractors,Transportation and pedestrian incidents,2024,4,0,4,0,0,9,9,2.5
+Drywall and Insulation Contractors,"Violence, animals, and other person-related incidents",2023,2,0,0,0,2,0,0,
+Electrical Contractors and Other Wiring Installation Contractors,Contact with objects and equipment,2023,129,0,22,34,73,1941,490,9.0
+Electrical Contractors and Other Wiring Installation Contractors,Contact with objects and equipment,2024,198,0,32,37,129,1933,372,4.0
+Electrical Contractors and Other Wiring Installation Contractors,"Exposure to harmful substances, environments, or electricity",2023,9,0,5,0,4,279,207,3.0
+Electrical Contractors and Other Wiring Installation Contractors,"Exposure to harmful substances, environments, or electricity",2024,13,0,4,2,7,332,292,12.0
+Electrical Contractors and Other Wiring Installation Contractors,"Falls, slips, and trips",2023,67,0,23,29,15,2912,1457,24.0
+Electrical Contractors and Other Wiring Installation Contractors,"Falls, slips, and trips",2024,92,0,36,26,30,4052,1511,29.0
+Electrical Contractors and Other Wiring Installation Contractors,Fires and explosions,2023,1,0,0,0,1,0,0,
+Electrical Contractors and Other Wiring Installation Contractors,Fires and explosions,2024,1,0,1,0,0,2,2,2.0
+Electrical Contractors and Other Wiring Installation Contractors,Not coded,2023,4,0,0,1,3,0,0,
+Electrical Contractors and Other Wiring Installation Contractors,Not coded,2024,11,0,5,4,2,618,370,5.0
+Electrical Contractors and Other Wiring Installation Contractors,Overexertion and bodily reaction,2023,60,0,20,27,13,2622,607,13.0
+Electrical Contractors and Other Wiring Installation Contractors,Overexertion and bodily reaction,2024,90,0,35,49,6,4659,952,9.0
+Electrical Contractors and Other Wiring Installation Contractors,Transportation and pedestrian incidents,2023,20,0,7,6,7,377,42,5.0
+Electrical Contractors and Other Wiring Installation Contractors,Transportation and pedestrian incidents,2024,10,0,3,4,3,130,13,4.0
+Electrical Contractors and Other Wiring Installation Contractors,"Violence, animals, and other person-related incidents",2023,4,0,2,0,2,62,62,31.0
+Finish Carpentry Contractors,Contact with objects and equipment,2023,34,0,15,5,14,598,183,6.5
+Finish Carpentry Contractors,Contact with objects and equipment,2024,24,0,7,10,7,264,87,4.0
+Finish Carpentry Contractors,"Exposure to harmful substances, environments, or electricity",2023,1,0,1,0,0,4,4,4.0
+Finish Carpentry Contractors,"Falls, slips, and trips",2023,10,0,3,2,5,186,21,4.5
+Finish Carpentry Contractors,"Falls, slips, and trips",2024,9,0,3,4,2,229,93,21.0
+Finish Carpentry Contractors,Overexertion and bodily reaction,2023,17,0,8,6,3,729,98,9.0
+Finish Carpentry Contractors,Overexertion and bodily reaction,2024,12,0,6,4,2,226,63,4.0
+Flooring Contractors,Contact with objects and equipment,2023,5,0,3,1,1,138,98,22.0
+Flooring Contractors,Contact with objects and equipment,2024,3,0,1,0,2,22,13,13.0
+Flooring Contractors,"Exposure to harmful substances, environments, or electricity",2024,1,0,1,0,0,34,34,34.0
+Flooring Contractors,"Falls, slips, and trips",2023,3,0,1,1,1,119,76,76.0
+Flooring Contractors,"Falls, slips, and trips",2024,3,0,1,1,1,177,90,90.0
+Flooring Contractors,Overexertion and bodily reaction,2024,1,0,0,1,0,20,0,
+Framing Contractors,Contact with objects and equipment,2023,522,0,145,193,184,8665,4083,10.0
+Framing Contractors,Contact with objects and equipment,2024,350,1,106,131,112,7356,4195,9.5
+Framing Contractors,"Exposure to harmful substances, environments, or electricity",2023,11,0,0,2,9,8,0,
+Framing Contractors,"Exposure to harmful substances, environments, or electricity",2024,10,0,5,2,3,60,44,7.0
+Framing Contractors,"Falls, slips, and trips",2023,208,1,84,88,35,9799,5075,40.5
+Framing Contractors,"Falls, slips, and trips",2024,148,0,75,52,21,7774,5295,42.0
+Framing Contractors,Not coded,2023,19,0,7,4,8,307,146,14.0
+Framing Contractors,Not coded,2024,25,0,9,12,4,454,196,14.0
+Framing Contractors,Overexertion and bodily reaction,2023,204,0,80,94,30,8766,3012,17.0
+Framing Contractors,Overexertion and bodily reaction,2024,100,0,39,45,16,3817,1692,15.0
+Framing Contractors,Transportation and pedestrian incidents,2023,5,0,1,0,4,132,132,132.0
+Framing Contractors,Transportation and pedestrian incidents,2024,7,0,4,0,3,178,178,12.5
+Framing Contractors,"Violence, animals, and other person-related incidents",2023,6,0,2,0,4,9,4,2.0
+Glass and Glazing Contractors,Contact with objects and equipment,2023,245,0,63,65,117,3032,1566,4.0
+Glass and Glazing Contractors,Contact with objects and equipment,2024,95,1,27,25,42,1241,779,5.0
+Glass and Glazing Contractors,"Exposure to harmful substances, environments, or electricity",2023,5,0,1,0,4,1,1,1.0
+Glass and Glazing Contractors,"Exposure to harmful substances, environments, or electricity",2024,1,0,1,0,0,1,1,1.0
+Glass and Glazing Contractors,"Falls, slips, and trips",2023,73,0,38,18,17,3887,2433,24.5
+Glass and Glazing Contractors,"Falls, slips, and trips",2024,25,0,12,8,5,1006,587,12.5
+Glass and Glazing Contractors,Not coded,2023,6,0,2,2,2,229,188,94.0
+Glass and Glazing Contractors,Not coded,2024,10,0,3,4,3,322,117,51.0
+Glass and Glazing Contractors,Overexertion and bodily reaction,2023,163,0,66,67,30,7632,3350,24.5
+Glass and Glazing Contractors,Overexertion and bodily reaction,2024,42,0,16,19,7,1615,445,9.0
+Glass and Glazing Contractors,Transportation and pedestrian incidents,2023,19,0,13,3,3,359,310,7.0
+Glass and Glazing Contractors,Transportation and pedestrian incidents,2024,5,0,3,1,1,59,34,3.0
+Glass and Glazing Contractors,"Violence, animals, and other person-related incidents",2023,2,0,1,1,0,154,26,26.0
+"Highway, Street, and Bridge Construction",Contact with objects and equipment,2023,309,0,71,52,186,4923,2444,13.0
+"Highway, Street, and Bridge Construction",Contact with objects and equipment,2024,322,0,76,65,181,5066,2432,11.0
+"Highway, Street, and Bridge Construction","Exposure to harmful substances, environments, or electricity",2023,77,0,14,4,59,119,60,2.5
+"Highway, Street, and Bridge Construction","Exposure to harmful substances, environments, or electricity",2024,91,0,12,3,76,413,322,4.0
+"Highway, Street, and Bridge Construction","Falls, slips, and trips",2023,153,0,75,35,43,7852,4604,42.0
+"Highway, Street, and Bridge Construction","Falls, slips, and trips",2024,142,0,78,32,32,7452,5335,45.0
+"Highway, Street, and Bridge Construction",Fires and explosions,2023,4,0,2,0,2,22,22,11.0
+"Highway, Street, and Bridge Construction",Fires and explosions,2024,3,0,1,0,2,30,30,30.0
+"Highway, Street, and Bridge Construction",Not coded,2023,28,1,6,6,15,806,455,20.0
+"Highway, Street, and Bridge Construction",Not coded,2024,71,1,28,9,33,2200,1555,13.0
+"Highway, Street, and Bridge Construction",Overexertion and bodily reaction,2023,227,0,103,79,45,10423,4973,28.0
+"Highway, Street, and Bridge Construction",Overexertion and bodily reaction,2024,184,0,81,58,45,7787,5184,39.0
+"Highway, Street, and Bridge Construction",Transportation and pedestrian incidents,2023,78,2,43,18,15,3404,2388,27.0
+"Highway, Street, and Bridge Construction",Transportation and pedestrian incidents,2024,76,0,31,26,19,2789,1338,11.0
+"Highway, Street, and Bridge Construction","Violence, animals, and other person-related incidents",2023,15,0,3,0,12,72,52,20.0
+"Highway, Street, and Bridge Construction","Violence, animals, and other person-related incidents",2024,2,0,1,1,0,103,100,100.0
+Industrial Building Construction,Contact with objects and equipment,2023,67,0,10,25,32,590,150,3.5
+Industrial Building Construction,Contact with objects and equipment,2024,20,0,5,7,8,99,21,2.0
+Industrial Building Construction,"Exposure to harmful substances, environments, or electricity",2023,10,0,1,1,8,195,15,15.0
+Industrial Building Construction,"Exposure to harmful substances, environments, or electricity",2024,2,0,0,0,2,0,0,
+Industrial Building Construction,"Falls, slips, and trips",2023,16,0,2,11,3,304,22,11.0
+Industrial Building Construction,"Falls, slips, and trips",2024,7,0,3,4,0,282,196,55.0
+Industrial Building Construction,Fires and explosions,2023,1,0,1,0,0,10,10,10.0
+Industrial Building Construction,Not coded,2023,3,0,0,2,1,52,0,
+Industrial Building Construction,Not coded,2024,2,0,0,1,1,26,0,
+Industrial Building Construction,Overexertion and bodily reaction,2023,67,0,11,46,10,4121,625,34.0
+Industrial Building Construction,Overexertion and bodily reaction,2024,6,0,2,4,0,193,5,2.5
+Industrial Building Construction,Transportation and pedestrian incidents,2023,5,0,3,1,1,684,160,6.0
+Industrial Building Construction,Transportation and pedestrian incidents,2024,1,0,0,0,1,0,0,
+Industrial Building Construction,"Violence, animals, and other person-related incidents",2023,3,0,1,2,0,22,15,15.0
+Land Subdivision,Contact with objects and equipment,2023,4,0,0,3,1,101,0,
+Land Subdivision,Contact with objects and equipment,2024,1,0,0,0,1,0,0,
+Land Subdivision,"Exposure to harmful substances, environments, or electricity",2023,1,0,0,0,1,0,0,
+Land Subdivision,"Exposure to harmful substances, environments, or electricity",2024,3,0,0,0,3,0,0,
+Land Subdivision,"Falls, slips, and trips",2023,4,0,2,2,0,98,7,3.5
+Land Subdivision,"Falls, slips, and trips",2024,1,0,0,0,1,0,0,
+Land Subdivision,Not coded,2023,1,0,0,0,1,0,0,
+Land Subdivision,Not coded,2024,1,0,0,0,1,0,0,
+Land Subdivision,Overexertion and bodily reaction,2023,7,0,0,7,0,305,13,4.0
+Land Subdivision,Transportation and pedestrian incidents,2023,2,0,0,2,0,118,1,1.0
+Land Subdivision,Transportation and pedestrian incidents,2024,1,0,1,0,0,1,1,1.0
+Land Subdivision,"Violence, animals, and other person-related incidents",2023,2,0,0,1,1,7,2,2.0
+Masonry Contractors,Contact with objects and equipment,2023,363,1,109,96,157,7117,4273,17.0
+Masonry Contractors,Contact with objects and equipment,2024,178,0,58,41,79,4505,2087,10.5
+Masonry Contractors,"Exposure to harmful substances, environments, or electricity",2023,22,0,10,1,11,340,335,9.5
+Masonry Contractors,"Exposure to harmful substances, environments, or electricity",2024,17,0,7,2,8,145,130,2.0
+Masonry Contractors,"Falls, slips, and trips",2023,225,1,111,62,51,10280,6504,34.0
+Masonry Contractors,"Falls, slips, and trips",2024,91,0,41,27,23,4926,2558,29.0
+Masonry Contractors,Not coded,2023,10,0,4,4,2,197,69,16.5
+Masonry Contractors,Not coded,2024,29,0,6,5,18,305,144,15.5
+Masonry Contractors,Overexertion and bodily reaction,2023,195,0,89,68,38,7700,4439,20.0
+Masonry Contractors,Overexertion and bodily reaction,2024,89,0,36,30,23,2713,1325,18.0
+Masonry Contractors,Transportation and pedestrian incidents,2023,10,0,4,3,3,333,81,18.0
+Masonry Contractors,Transportation and pedestrian incidents,2024,14,0,1,3,10,169,94,94.0
+Masonry Contractors,"Violence, animals, and other person-related incidents",2023,3,0,1,0,2,4,2,2.0
+New Housing For-Sale Builders,Contact with objects and equipment,2024,14,0,2,1,11,101,94,47.0
+New Housing For-Sale Builders,"Exposure to harmful substances, environments, or electricity",2024,1,0,0,0,1,0,0,
+New Housing For-Sale Builders,"Falls, slips, and trips",2024,3,0,1,0,2,130,130,130.0
+New Housing For-Sale Builders,Not coded,2024,2,0,0,1,1,8,0,
+New Housing For-Sale Builders,Overexertion and bodily reaction,2024,7,0,1,0,6,171,171,171.0
+New Multifamily Housing Construction (except For-Sale Builders),Contact with objects and equipment,2023,24,0,3,6,15,81,5,1.0
+New Multifamily Housing Construction (except For-Sale Builders),Contact with objects and equipment,2024,3,0,1,0,2,10,10,10.0
+New Multifamily Housing Construction (except For-Sale Builders),"Exposure to harmful substances, environments, or electricity",2023,1,0,1,0,0,8,8,8.0
+New Multifamily Housing Construction (except For-Sale Builders),"Falls, slips, and trips",2023,10,0,4,4,2,329,189,3.5
+New Multifamily Housing Construction (except For-Sale Builders),Overexertion and bodily reaction,2023,9,0,2,5,2,420,8,4.0
+New Multifamily Housing Construction (except For-Sale Builders),Overexertion and bodily reaction,2024,2,0,0,1,1,114,0,
+New Multifamily Housing Construction (except For-Sale Builders),"Violence, animals, and other person-related incidents",2023,1,0,1,0,0,5,5,5.0
+New Single-Family Housing Construction (except For-Sale Builders),Contact with objects and equipment,2023,31,0,11,8,12,233,80,2.0
+New Single-Family Housing Construction (except For-Sale Builders),Contact with objects and equipment,2024,39,0,2,13,24,304,23,3.5
+New Single-Family Housing Construction (except For-Sale Builders),"Exposure to harmful substances, environments, or electricity",2023,17,0,8,0,9,36,36,5.0
+New Single-Family Housing Construction (except For-Sale Builders),"Exposure to harmful substances, environments, or electricity",2024,8,0,1,0,7,1,1,1.0
+New Single-Family Housing Construction (except For-Sale Builders),"Falls, slips, and trips",2023,19,0,6,6,7,542,310,3.0
+New Single-Family Housing Construction (except For-Sale Builders),"Falls, slips, and trips",2024,18,0,4,6,8,605,454,9.0
+New Single-Family Housing Construction (except For-Sale Builders),Not coded,2023,1,0,1,0,0,23,23,23.0
+New Single-Family Housing Construction (except For-Sale Builders),Not coded,2024,8,0,1,1,6,141,110,110.0
+New Single-Family Housing Construction (except For-Sale Builders),Overexertion and bodily reaction,2023,17,0,4,6,7,321,42,7.5
+New Single-Family Housing Construction (except For-Sale Builders),Overexertion and bodily reaction,2024,15,0,4,7,4,839,445,23.0
+New Single-Family Housing Construction (except For-Sale Builders),Transportation and pedestrian incidents,2023,2,0,0,0,2,0,0,
+New Single-Family Housing Construction (except For-Sale Builders),Transportation and pedestrian incidents,2024,4,0,0,2,2,89,8,8.0
+New Single-Family Housing Construction (except For-Sale Builders),"Violence, animals, and other person-related incidents",2023,1,0,0,0,1,0,0,
+Oil and Gas Pipeline and Related Structures Construction,Contact with objects and equipment,2023,5,0,0,1,4,49,0,
+Oil and Gas Pipeline and Related Structures Construction,Contact with objects and equipment,2024,14,0,1,0,13,71,21,21.0
+Oil and Gas Pipeline and Related Structures Construction,"Falls, slips, and trips",2023,1,0,1,0,0,180,180,180.0
+Oil and Gas Pipeline and Related Structures Construction,"Falls, slips, and trips",2024,4,0,2,0,2,160,149,74.5
+Oil and Gas Pipeline and Related Structures Construction,Not coded,2024,1,0,0,1,0,57,0,
+Oil and Gas Pipeline and Related Structures Construction,Overexertion and bodily reaction,2023,1,0,0,1,0,19,0,
+Oil and Gas Pipeline and Related Structures Construction,Overexertion and bodily reaction,2024,2,0,2,0,0,66,66,33.0
+Other Building Equipment Contractors,Contact with objects and equipment,2023,42,0,4,15,23,539,241,28.5
+Other Building Equipment Contractors,Contact with objects and equipment,2024,9,0,1,2,6,104,2,2.0
+Other Building Equipment Contractors,"Exposure to harmful substances, environments, or electricity",2023,1,0,0,0,1,0,0,
+Other Building Equipment Contractors,"Falls, slips, and trips",2023,12,0,6,4,2,562,242,12.0
+Other Building Equipment Contractors,"Falls, slips, and trips",2024,5,0,2,0,3,135,80,40.0
+Other Building Equipment Contractors,Not coded,2023,8,0,2,4,2,370,313,150.0
+Other Building Equipment Contractors,Not coded,2024,1,0,0,1,0,62,0,
+Other Building Equipment Contractors,Overexertion and bodily reaction,2023,17,0,7,9,1,1140,656,98.0
+Other Building Equipment Contractors,Transportation and pedestrian incidents,2023,5,0,4,1,0,756,524,154.0
+Other Building Equipment Contractors,"Violence, animals, and other person-related incidents",2023,1,0,0,0,1,0,0,
+Other Building Finishing Contractors,Contact with objects and equipment,2023,8,0,7,0,1,119,101,1.5
+Other Building Finishing Contractors,Contact with objects and equipment,2024,11,0,6,0,5,278,278,3.5
+Other Building Finishing Contractors,"Exposure to harmful substances, environments, or electricity",2023,1,0,0,0,1,0,0,
+Other Building Finishing Contractors,"Exposure to harmful substances, environments, or electricity",2024,1,0,0,0,1,0,0,
+Other Building Finishing Contractors,"Falls, slips, and trips",2023,6,0,3,1,2,240,77,12.0
+Other Building Finishing Contractors,"Falls, slips, and trips",2024,1,0,0,0,1,0,0,
+Other Building Finishing Contractors,Not coded,2023,1,0,0,0,1,0,0,
+Other Building Finishing Contractors,Not coded,2024,4,0,1,1,2,258,253,253.0
+Other Building Finishing Contractors,Overexertion and bodily reaction,2023,7,0,4,3,0,76,27,5.0
+Other Building Finishing Contractors,Overexertion and bodily reaction,2024,9,0,4,4,1,352,173,40.5
+"Other Foundation, Structure, and Building Exterior Contractors",Contact with objects and equipment,2023,118,0,19,41,58,3006,744,4.0
+"Other Foundation, Structure, and Building Exterior Contractors",Contact with objects and equipment,2024,52,0,13,8,31,1194,301,20.0
+"Other Foundation, Structure, and Building Exterior Contractors","Exposure to harmful substances, environments, or electricity",2023,4,0,1,1,2,10,3,3.0
+"Other Foundation, Structure, and Building Exterior Contractors","Exposure to harmful substances, environments, or electricity",2024,3,0,0,0,3,0,0,
+"Other Foundation, Structure, and Building Exterior Contractors","Falls, slips, and trips",2023,40,0,15,11,14,2266,1217,100.0
+"Other Foundation, Structure, and Building Exterior Contractors","Falls, slips, and trips",2024,25,0,10,12,3,1339,479,38.0
+"Other Foundation, Structure, and Building Exterior Contractors",Fires and explosions,2023,1,0,0,0,1,0,0,
+"Other Foundation, Structure, and Building Exterior Contractors",Not coded,2023,5,0,3,1,1,30,11,3.0
+"Other Foundation, Structure, and Building Exterior Contractors",Not coded,2024,5,0,3,2,0,471,322,8.0
+"Other Foundation, Structure, and Building Exterior Contractors",Overexertion and bodily reaction,2023,43,0,3,21,19,1596,47,13.0
+"Other Foundation, Structure, and Building Exterior Contractors",Overexertion and bodily reaction,2024,18,0,4,13,1,1086,108,7.0
+"Other Foundation, Structure, and Building Exterior Contractors",Transportation and pedestrian incidents,2023,4,0,0,2,2,346,0,
+"Other Foundation, Structure, and Building Exterior Contractors",Transportation and pedestrian incidents,2024,3,0,0,0,3,0,0,
+"Other Foundation, Structure, and Building Exterior Contractors","Violence, animals, and other person-related incidents",2023,2,0,0,2,0,192,0,
+Other Heavy and Civil Engineering Construction,Contact with objects and equipment,2023,40,0,7,16,17,1870,461,24.0
+Other Heavy and Civil Engineering Construction,Contact with objects and equipment,2024,46,0,7,10,29,1480,795,132.0
+Other Heavy and Civil Engineering Construction,"Exposure to harmful substances, environments, or electricity",2023,10,0,2,3,5,640,360,180.0
+Other Heavy and Civil Engineering Construction,"Exposure to harmful substances, environments, or electricity",2024,5,0,2,0,3,182,182,91.0
+Other Heavy and Civil Engineering Construction,"Falls, slips, and trips",2023,7,0,2,2,3,502,360,180.0
+Other Heavy and Civil Engineering Construction,"Falls, slips, and trips",2024,12,0,3,6,3,1127,367,180.0
+Other Heavy and Civil Engineering Construction,Fires and explosions,2023,5,0,5,0,0,727,727,180.0
+Other Heavy and Civil Engineering Construction,Not coded,2024,1,0,0,0,1,0,0,
+Other Heavy and Civil Engineering Construction,Overexertion and bodily reaction,2023,11,0,4,5,2,492,310,70.5
+Other Heavy and Civil Engineering Construction,Overexertion and bodily reaction,2024,5,0,3,2,0,502,353,164.0
+Other Heavy and Civil Engineering Construction,Transportation and pedestrian incidents,2023,1,0,0,1,0,4,0,
+Other Heavy and Civil Engineering Construction,Transportation and pedestrian incidents,2024,1,0,1,0,0,58,58,58.0
+Other Heavy and Civil Engineering Construction,"Violence, animals, and other person-related incidents",2023,1,0,0,0,1,0,0,
+Other Heavy and Civil Engineering Construction,"Violence, animals, and other person-related incidents",2024,1,0,1,0,0,70,70,70.0
+Painting and Wall Covering Contractors,Contact with objects and equipment,2023,8,0,1,2,5,134,33,33.0
+Painting and Wall Covering Contractors,Contact with objects and equipment,2024,15,0,3,1,11,25,22,2.0
+Painting and Wall Covering Contractors,"Exposure to harmful substances, environments, or electricity",2023,1,0,1,0,0,65,65,65.0
+Painting and Wall Covering Contractors,"Exposure to harmful substances, environments, or electricity",2024,3,0,1,0,2,4,4,4.0
+Painting and Wall Covering Contractors,"Falls, slips, and trips",2023,13,0,5,3,5,709,192,18.0
+Painting and Wall Covering Contractors,"Falls, slips, and trips",2024,9,0,4,1,4,317,61,13.5
+Painting and Wall Covering Contractors,Not coded,2023,1,0,0,0,1,0,0,
+Painting and Wall Covering Contractors,Not coded,2024,7,0,2,0,5,309,309,154.5
+Painting and Wall Covering Contractors,Overexertion and bodily reaction,2023,7,0,4,1,2,297,247,60.0
+Painting and Wall Covering Contractors,Overexertion and bodily reaction,2024,8,0,1,1,6,27,6,6.0
+Painting and Wall Covering Contractors,Transportation and pedestrian incidents,2023,2,0,0,1,1,19,0,
+"Plumbing, Heating, and Air-Conditioning Contractors",Contact with objects and equipment,2023,289,0,61,61,167,3121,1224,4.0
+"Plumbing, Heating, and Air-Conditioning Contractors",Contact with objects and equipment,2024,228,0,56,38,134,2605,1308,6.0
+"Plumbing, Heating, and Air-Conditioning Contractors","Exposure to harmful substances, environments, or electricity",2023,47,0,11,8,28,374,257,3.0
+"Plumbing, Heating, and Air-Conditioning Contractors","Exposure to harmful substances, environments, or electricity",2024,18,0,6,1,11,56,47,7.0
+"Plumbing, Heating, and Air-Conditioning Contractors","Falls, slips, and trips",2023,113,0,37,43,33,3962,1118,8.0
+"Plumbing, Heating, and Air-Conditioning Contractors","Falls, slips, and trips",2024,94,0,51,13,30,2809,2177,13.0
+"Plumbing, Heating, and Air-Conditioning Contractors",Fires and explosions,2023,2,0,0,1,1,180,0,
+"Plumbing, Heating, and Air-Conditioning Contractors",Fires and explosions,2024,1,0,1,0,0,24,24,24.0
+"Plumbing, Heating, and Air-Conditioning Contractors",Not coded,2023,24,0,7,4,13,211,75,5.0
+"Plumbing, Heating, and Air-Conditioning Contractors",Not coded,2024,25,0,13,3,9,1048,723,35.0
+"Plumbing, Heating, and Air-Conditioning Contractors",Overexertion and bodily reaction,2023,189,0,49,85,55,6108,1333,10.0
+"Plumbing, Heating, and Air-Conditioning Contractors",Overexertion and bodily reaction,2024,101,0,42,31,28,3571,1786,16.0
+"Plumbing, Heating, and Air-Conditioning Contractors",Transportation and pedestrian incidents,2023,40,0,15,15,10,884,410,23.0
+"Plumbing, Heating, and Air-Conditioning Contractors",Transportation and pedestrian incidents,2024,12,0,4,0,8,38,36,2.5
+"Plumbing, Heating, and Air-Conditioning Contractors","Violence, animals, and other person-related incidents",2023,22,0,3,4,15,209,177,21.0
+Poured Concrete Foundation and Structure Contractors,Contact with objects and equipment,2023,1206,0,315,418,473,26425,10213,10.0
+Poured Concrete Foundation and Structure Contractors,Contact with objects and equipment,2024,763,0,215,264,284,20461,8290,10.5
+Poured Concrete Foundation and Structure Contractors,"Exposure to harmful substances, environments, or electricity",2023,63,1,21,12,29,154,79,2.0
+Poured Concrete Foundation and Structure Contractors,"Exposure to harmful substances, environments, or electricity",2024,48,0,16,7,25,284,175,3.0
+Poured Concrete Foundation and Structure Contractors,"Falls, slips, and trips",2023,535,2,234,196,103,26039,13872,31.0
+Poured Concrete Foundation and Structure Contractors,"Falls, slips, and trips",2024,279,0,118,99,62,12589,6618,36.0
+Poured Concrete Foundation and Structure Contractors,Fires and explosions,2023,1,0,0,1,0,25,0,
+Poured Concrete Foundation and Structure Contractors,Fires and explosions,2024,5,0,2,2,1,262,159,79.5
+Poured Concrete Foundation and Structure Contractors,Not coded,2023,50,0,24,13,13,1803,1160,13.5
+Poured Concrete Foundation and Structure Contractors,Not coded,2024,58,0,21,18,19,1842,628,19.5
+Poured Concrete Foundation and Structure Contractors,Overexertion and bodily reaction,2023,489,0,168,220,101,19285,6867,17.0
+Poured Concrete Foundation and Structure Contractors,Overexertion and bodily reaction,2024,278,0,104,123,51,12002,4966,19.0
+Poured Concrete Foundation and Structure Contractors,Transportation and pedestrian incidents,2023,61,1,27,10,23,2359,1670,35.0
+Poured Concrete Foundation and Structure Contractors,Transportation and pedestrian incidents,2024,57,0,16,8,33,933,650,6.0
+Poured Concrete Foundation and Structure Contractors,"Violence, animals, and other person-related incidents",2023,11,0,2,0,9,3,3,1.5
+Power and Communication Line and Related Structures Construction,Contact with objects and equipment,2023,86,0,17,25,44,1874,799,10.5
+Power and Communication Line and Related Structures Construction,Contact with objects and equipment,2024,98,0,26,16,56,2168,1170,12.0
+Power and Communication Line and Related Structures Construction,"Exposure to harmful substances, environments, or electricity",2023,18,0,6,3,9,236,89,6.5
+Power and Communication Line and Related Structures Construction,"Exposure to harmful substances, environments, or electricity",2024,14,0,6,0,8,430,405,35.0
+Power and Communication Line and Related Structures Construction,"Falls, slips, and trips",2023,20,0,9,6,5,1416,498,59.0
+Power and Communication Line and Related Structures Construction,"Falls, slips, and trips",2024,23,0,7,5,11,858,246,37.0
+Power and Communication Line and Related Structures Construction,Not coded,2023,4,0,1,1,2,192,86,86.0
+Power and Communication Line and Related Structures Construction,Not coded,2024,10,0,7,1,2,620,180,19.0
+Power and Communication Line and Related Structures Construction,Overexertion and bodily reaction,2023,28,0,8,11,9,1024,491,49.0
+Power and Communication Line and Related Structures Construction,Overexertion and bodily reaction,2024,18,0,9,5,4,996,463,20.0
+Power and Communication Line and Related Structures Construction,Transportation and pedestrian incidents,2023,12,1,4,4,3,222,193,10.0
+Power and Communication Line and Related Structures Construction,Transportation and pedestrian incidents,2024,15,1,8,2,4,879,467,47.0
+Power and Communication Line and Related Structures Construction,"Violence, animals, and other person-related incidents",2023,7,0,1,0,6,139,139,139.0
+Power and Communication Line and Related Structures Construction,"Violence, animals, and other person-related incidents",2024,2,0,0,0,2,0,0,
+Residential Remodelers,Contact with objects and equipment,2023,41,0,9,16,16,448,70,4.0
+Residential Remodelers,Contact with objects and equipment,2024,28,0,9,9,10,240,99,5.0
+Residential Remodelers,"Exposure to harmful substances, environments, or electricity",2023,2,0,1,0,1,2,1,1.0
+Residential Remodelers,"Exposure to harmful substances, environments, or electricity",2024,1,0,1,0,0,4,4,4.0
+Residential Remodelers,"Falls, slips, and trips",2023,33,0,16,13,4,2333,910,10.0
+Residential Remodelers,"Falls, slips, and trips",2024,11,0,7,3,1,466,101,9.0
+Residential Remodelers,Not coded,2023,2,0,0,1,1,180,0,
+Residential Remodelers,Not coded,2024,7,0,4,0,3,177,177,13.5
+Residential Remodelers,Overexertion and bodily reaction,2023,32,0,6,22,4,2434,231,12.5
+Residential Remodelers,Overexertion and bodily reaction,2024,14,0,7,4,3,427,308,7.0
+Residential Remodelers,Transportation and pedestrian incidents,2023,5,0,4,0,1,122,62,30.0
+Residential Remodelers,Transportation and pedestrian incidents,2024,6,0,3,1,2,36,10,2.0
+Residential Remodelers,"Violence, animals, and other person-related incidents",2023,1,0,0,1,0,11,1,1.0
+Roofing Contractors,Contact with objects and equipment,2023,736,0,193,192,351,10673,5289,7.0
+Roofing Contractors,Contact with objects and equipment,2024,321,0,67,109,145,5181,1833,7.0
+Roofing Contractors,"Exposure to harmful substances, environments, or electricity",2023,67,0,22,18,27,629,317,4.0
+Roofing Contractors,"Exposure to harmful substances, environments, or electricity",2024,31,0,13,4,14,489,420,4.0
+Roofing Contractors,"Falls, slips, and trips",2023,534,1,281,155,97,30045,17732,41.0
+Roofing Contractors,"Falls, slips, and trips",2024,250,2,128,86,34,13411,6812,20.0
+Roofing Contractors,Fires and explosions,2023,8,0,4,1,3,137,108,24.0
+Roofing Contractors,Fires and explosions,2024,1,0,0,0,1,0,0,
+Roofing Contractors,Not coded,2023,50,0,25,8,17,1129,597,9.0
+Roofing Contractors,Not coded,2024,38,0,11,19,8,1383,593,17.0
+Roofing Contractors,Overexertion and bodily reaction,2023,407,0,171,157,79,15519,7042,18.0
+Roofing Contractors,Overexertion and bodily reaction,2024,162,0,57,79,26,5876,1878,8.0
+Roofing Contractors,Transportation and pedestrian incidents,2023,85,0,44,16,25,2369,1544,14.5
+Roofing Contractors,Transportation and pedestrian incidents,2024,19,0,8,5,6,871,692,22.0
+Roofing Contractors,"Violence, animals, and other person-related incidents",2023,31,0,8,5,18,262,80,3.0
+Roofing Contractors,"Violence, animals, and other person-related incidents",2024,2,0,1,0,1,2,2,2.0
+Siding Contractors,Contact with objects and equipment,2023,48,0,21,7,20,540,168,5.0
+Siding Contractors,Contact with objects and equipment,2024,20,0,6,5,9,267,215,14.0
+Siding Contractors,"Exposure to harmful substances, environments, or electricity",2023,4,0,2,0,2,5,5,2.5
+Siding Contractors,"Falls, slips, and trips",2023,40,0,29,5,6,2058,1552,19.0
+Siding Contractors,"Falls, slips, and trips",2024,10,0,7,3,0,526,410,44.0
+Siding Contractors,Not coded,2023,2,0,0,1,1,1,0,
+Siding Contractors,Not coded,2024,1,0,1,0,0,28,28,28.0
+Siding Contractors,Overexertion and bodily reaction,2023,35,0,24,5,6,1344,944,15.0
+Siding Contractors,Overexertion and bodily reaction,2024,3,0,2,0,1,188,126,63.0
+Siding Contractors,Transportation and pedestrian incidents,2023,3,0,2,0,1,33,33,16.5
+Siding Contractors,"Violence, animals, and other person-related incidents",2023,3,0,1,1,1,15,2,2.0
+Site Preparation Contractors,Contact with objects and equipment,2023,50,0,6,17,27,920,347,26.0
+Site Preparation Contractors,Contact with objects and equipment,2024,36,0,10,12,14,879,183,10.5
+Site Preparation Contractors,"Exposure to harmful substances, environments, or electricity",2023,4,0,1,0,3,13,2,2.0
+Site Preparation Contractors,"Exposure to harmful substances, environments, or electricity",2024,6,0,4,1,1,55,54,1.0
+Site Preparation Contractors,"Falls, slips, and trips",2023,8,0,1,4,3,101,3,3.0
+Site Preparation Contractors,"Falls, slips, and trips",2024,17,0,9,2,6,683,279,9.0
+Site Preparation Contractors,Fires and explosions,2024,1,0,0,1,0,47,0,
+Site Preparation Contractors,Not coded,2024,9,1,4,1,3,482,374,66.5
+Site Preparation Contractors,Overexertion and bodily reaction,2023,23,0,8,12,3,1246,237,14.0
+Site Preparation Contractors,Overexertion and bodily reaction,2024,13,0,6,4,3,523,113,6.0
+Site Preparation Contractors,Transportation and pedestrian incidents,2023,4,0,0,3,1,150,0,
+Site Preparation Contractors,Transportation and pedestrian incidents,2024,2,0,1,1,0,133,4,4.0
+Site Preparation Contractors,"Violence, animals, and other person-related incidents",2023,2,0,0,0,2,0,0,
+Structural Steel and Precast Concrete Contractors,Contact with objects and equipment,2023,471,0,146,115,210,10801,5734,15.5
+Structural Steel and Precast Concrete Contractors,Contact with objects and equipment,2024,256,0,56,76,124,5886,2992,30.0
+Structural Steel and Precast Concrete Contractors,"Exposure to harmful substances, environments, or electricity",2023,25,0,13,1,11,401,223,5.0
+Structural Steel and Precast Concrete Contractors,"Exposure to harmful substances, environments, or electricity",2024,22,0,7,2,13,39,31,4.0
+Structural Steel and Precast Concrete Contractors,"Falls, slips, and trips",2023,163,1,78,41,43,7400,4863,30.0
+Structural Steel and Precast Concrete Contractors,"Falls, slips, and trips",2024,95,0,44,28,23,4771,3308,47.0
+Structural Steel and Precast Concrete Contractors,Fires and explosions,2023,2,0,2,0,0,9,9,4.5
+Structural Steel and Precast Concrete Contractors,Not coded,2023,18,0,6,3,9,107,71,2.0
+Structural Steel and Precast Concrete Contractors,Not coded,2024,15,0,5,6,4,829,488,117.0
+Structural Steel and Precast Concrete Contractors,Overexertion and bodily reaction,2023,111,0,43,48,20,4727,2415,15.0
+Structural Steel and Precast Concrete Contractors,Overexertion and bodily reaction,2024,75,0,26,32,17,2699,1143,30.5
+Structural Steel and Precast Concrete Contractors,Transportation and pedestrian incidents,2023,7,0,3,2,2,650,454,180.0
+Structural Steel and Precast Concrete Contractors,Transportation and pedestrian incidents,2024,3,0,0,3,0,220,0,
+Structural Steel and Precast Concrete Contractors,"Violence, animals, and other person-related incidents",2023,5,0,0,1,4,7,0,
+Structural Steel and Precast Concrete Contractors,"Violence, animals, and other person-related incidents",2024,2,0,0,0,2,0,0,
+Tile and Terrazzo Contractors,Contact with objects and equipment,2023,6,0,4,0,2,22,14,2.0
+Tile and Terrazzo Contractors,"Exposure to harmful substances, environments, or electricity",2023,2,0,1,1,0,13,7,7.0
+Tile and Terrazzo Contractors,"Falls, slips, and trips",2023,1,0,0,1,0,22,0,
+Tile and Terrazzo Contractors,Overexertion and bodily reaction,2023,3,0,0,3,0,52,0,
+Tile and Terrazzo Contractors,Transportation and pedestrian incidents,2023,1,0,1,0,0,10,10,10.0
+Tile and Terrazzo Contractors,"Violence, animals, and other person-related incidents",2023,1,0,1,0,0,21,12,12.0
+Water and Sewer Line and Related Structures Construction,Contact with objects and equipment,2023,45,0,3,16,26,358,23,6.5
+Water and Sewer Line and Related Structures Construction,Contact with objects and equipment,2024,70,0,16,16,38,1296,718,13.0
+Water and Sewer Line and Related Structures Construction,"Exposure to harmful substances, environments, or electricity",2023,10,0,3,0,7,128,128,2.0
+Water and Sewer Line and Related Structures Construction,"Exposure to harmful substances, environments, or electricity",2024,7,0,1,0,6,6,6,6.0
+Water and Sewer Line and Related Structures Construction,"Falls, slips, and trips",2023,28,0,7,12,9,812,467,48.0
+Water and Sewer Line and Related Structures Construction,"Falls, slips, and trips",2024,35,0,17,9,9,1619,913,34.0
+Water and Sewer Line and Related Structures Construction,Not coded,2023,4,0,0,0,4,0,0,
+Water and Sewer Line and Related Structures Construction,Not coded,2024,12,0,3,4,5,386,209,90.0
+Water and Sewer Line and Related Structures Construction,Overexertion and bodily reaction,2023,34,0,14,11,9,1282,743,26.0
+Water and Sewer Line and Related Structures Construction,Overexertion and bodily reaction,2024,25,0,8,11,6,422,76,7.0
+Water and Sewer Line and Related Structures Construction,Transportation and pedestrian incidents,2023,11,0,2,5,4,135,9,4.5
+Water and Sewer Line and Related Structures Construction,Transportation and pedestrian incidents,2024,5,1,2,0,2,360,201,100.5
+Water and Sewer Line and Related Structures Construction,"Violence, animals, and other person-related incidents",2023,4,0,2,1,1,9,8,4.0
