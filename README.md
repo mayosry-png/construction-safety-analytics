@@ -3,7 +3,7 @@
 **What 18,701 recordable cases reported by 3,659 US construction establishments say about where
 harm concentrates, and what the data cannot tell you about why.**
 
-Interactive dashboard: **https://mayosry-png.github.io/construction-hse-analytics/**
+Interactive dashboard: **https://mayosry-png.github.io/construction-safety-analytics/**
 Notebook with all outputs: [`notebooks/01_hse_analysis.ipynb`](notebooks/01_hse_analysis.ipynb)
 
 ---
@@ -280,7 +280,7 @@ Bureau.
 **ماذا تقول ١٨٧٠١ حالة إصابة ومرض مسجّلة في ٣٦٥٩ منشأة مقاولات أمريكية عن أماكن تركّز الخطر، وما لا
 تستطيع هذه البيانات قوله عن أسبابه.**
 
-لوحة المعلومات التفاعلية: **https://mayosry-png.github.io/construction-hse-analytics/**
+لوحة المعلومات التفاعلية: **https://mayosry-png.github.io/construction-safety-analytics/**
 الدفتر التحليلي مع كامل المخرجات: `notebooks/01_hse_analysis.ipynb`
 
 ## نظرة عامة
